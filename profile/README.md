@@ -74,8 +74,6 @@ The power of the Melissa specification is best seen when compared to other forma
 
 (Molecule vs JSON vs Protobuf comparison source: [here](https://website-sooty-chi-72.vercel.app/lessons/11-molecule-serialization))
 
----
-
 [^1]: Uint8Array(16): `[1, 5, 12, 15, 16, 77, 101, 108, 105, 115, 115, 97, 78, 97, 188, 1]`
 
 [^2]: Uint8Array(17): `[1, 5, 12, 16, 17, 77, 101, 108, 105, 115, 115, 97, 78, 97, 188, 0, 1]` - The difference compared to the TypeScript encoder is because there's no `u24` in Rust natively, so `u32` was used to encode `12345678`
